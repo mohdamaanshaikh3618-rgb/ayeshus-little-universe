@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ayeshu's Little Universe ✨</title>
+      
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Magical background decorations -->
+    <div class="stars"></div>
+
+    <!-- Opening screen -->
+    <main id="opening-screen" class="opening-screen">
+
+        <div class="library-glow"></div>
+
+        <p class="small-heading">A LITTLE WORLD OF MAGIC</p>
+
+        <div class="floating-books" aria-hidden="true">
+            <span>📕</span>
+            <span>📘</span>
+            <span>📗</span>
+        </div>
+
+        <h1>Ayeshu's Little Universe</h1>
+
+        <p class="subtitle">A World Between Magic and Dreams</p>
+
+        <div class="golden-line"></div>
+
+        <div class="welcome-book">
+            <span class="book-icon">📖</span>
+
+            <p>
+                Somewhere between the pages of ordinary life,
+                there exists a little world filled with magic,
+                stories and surprises.
+            </p>
+        </div>
+
+        <p class="invitation">
+            Dear Ayeshu, a little universe has been waiting for you.
+        </p>
+
+        <button id="enter-button" class="magic-button">
+            Open the Magical Library ✨
+        </button>
+
+        <p class="bottom-note">A little universe, made with care.</p>
+
+    </main>
+
+
+    <!-- Main library screen -->
+    <section id="library-screen" class="library-screen hidden">
+
+        <p class="small-heading">WELCOME TO YOUR LITTLE WORLD</p>
+
+        <h2>The Magical Library</h2>
+
+        <p class="library-description">
+            Eight little books. Eight different worlds.
+            Choose a story and let the adventure begin.
+        </p>
+
+        <div class="books-container">
+
+            <button class="chapter-book" data-chapter="entrance">
+    <span class="book-icon">✨</span>
+    <h3>The Magical Entrance</h3>
+    <p>Where a little universe begins</p>
+</button>
+
+<button class="chapter-book" data-chapter="magic">
+    <span class="book-icon">🪄</span>
+    <h3>The School of Magic</h3>
+    <p>A place where magic lives</p>
+</button>
+
+<button class="chapter-book" data-chapter="fairytale">
+    <span class="book-icon">👑</span>
+    <h3>Once Upon a Time</h3>
+    <p>A fairytale written in the stars</p>
+</button>
+
+<button class="chapter-book" data-chapter="marvel">
+    <span class="book-icon">🦸</span>
+    <h3>The Multiverse of Madness</h3>
+    <p>Into a universe of heroes</p>
+</button>
+
+<button class="chapter-book" data-chapter="garden">
+    <span class="book-icon">🌻</span>
+    <h3>The Golden Garden</h3>
+    <p>A little sunshine and happiness</p>
+</button>
+
+<button class="chapter-book" data-chapter="cats">
+    <span class="book-icon">🐈</span>
+    <h3>The Kingdom of Cats</h3>
+    <p>A kingdom full of fluffy magic</p>
+</button>
+
+<button class="chapter-book" data-chapter="bookshop">
+    <span class="book-icon">📚</span>
+    <h3>The Cozy Bookshop</h3>
+    <p>Stories waiting to be discovered</p>
+</button>
+
+<button class="chapter-book" data-chapter="letter">
+    <span class="book-icon">💌</span>
+    <h3>A Letter Just for You</h3>
+    <p>Something special from the heart</p>
+</button>
+
+        </div>
+
+        <p class="library-footer">
+            Your adventure is just beginning ✨
+        </p>
+
+    </section>
+
+<!-- CHAPTER SCREEN -->
+<section id="chapter-screen" class="chapter-screen hidden">
+
+    <button id="back-button" class="back-button">
+        ← Back to Library
+    </button>
+
+   <div class="chapter-content" id="chapter-content">
+
+    <div id="chapter-icon" class="chapter-icon">✨</div>
+
+    <h2 id="chapter-title">Chapter Title</h2>
+
+    <p id="chapter-description">
+        Your magical adventure begins here.
+    </p>
+
+    <div class="chapter-divider">✦ ✧ ✦</div>
+
+    <div id="entrance-story" class="entrance-story hidden">
+
+        <div class="story-book">📖</div>
+
+        <p class="story-line">
+            Somewhere between the pages of ordinary life,
+            there exists a little world filled with magic,
+            stories and surprises.
+        </p>
+
+        <p class="story-line">
+            A world where imagination has no boundaries
+            and every little corner hides something wonderful.
+        </p>
+
+        <p class="story-line">
+            And today, one special visitor has been invited
+            to discover it.
+        </p>
+
+        <h3 class="visitor-message">
+            Dear Ayeshu, a little universe has been waiting for you. ✨
+        </h3>
+       
+        <button id="enter-universe-button" class="magic-enter-button">
+           Open the Magical Library ✨
+        </button>
+
+    </div>
+
+    <!-- CHAPTER 2: SCHOOL OF MAGIC -->
+
+<div id="magic-school" class="magic-school hidden">
+
+    <div class="academy-symbol">🏰</div>
+
+    <p class="academy-label">THE ENCHANTED ACADEMY</p>
+
+    <h2>Welcome to the School of Magic</h2>
+
+    <p class="academy-intro">
+        Every great magician begins somewhere.
+        Today, your magical education begins here, Ayeshu!
+    </p>
+
+    <div class="magic-lessons">
+
+        <button class="lesson-card" data-lesson="spells">
+            <span>🪄</span>
+            <h3>The Art of Spells</h3>
+            <p>Discover the magic hidden in words.</p>
+        </button>
+
+        <button class="lesson-card" data-lesson="potions">
+            <span>🧪</span>
+            <h3>The Potion Room</h3>
+            <p>Explore a world of mysterious mixtures.</p>
+        </button>
+
+        <button class="lesson-card" data-lesson="creatures">
+            <span>🐉</span>
+            <h3>Magical Creatures</h3>
+            <p>Meet some extraordinary little beings.</p>
+        </button>
+
+    </div>
+
+    <div id="lesson-display" class="lesson-display hidden">
+
+        <h3 id="lesson-title"></h3>
+
+        <p id="lesson-description"></p>
+
+        <button id="close-lesson" class="magic-enter-button">
+            Back to Lessons
+        </button>
+
+    </div>
+
+    <div class="spell-challenge">
+
+        <h3>✨ A Little Magical Challenge</h3>
+
+        <p>
+            If you could choose one magical ability,
+            what would you choose?
+        </p>
+
+        <div class="spell-options">
+
+            <button class="spell-option" data-spell="time">
+                ⏳ Time Travel
+            </button>
+
+            <button class="spell-option" data-spell="invisibility">
+                👻 Invisibility
+            </button>
+
+            <button class="spell-option" data-spell="teleport">
+                🌌 Teleportation
+            </button>
+
+        </div>
+
+        <p id="spell-result" class="spell-result"></p>
+
+    </div>
+
+</div>
+
+    <p id="coming-soon" class="coming-soon">
+        A little more magic is being prepared for this chapter...
+    </p>
+  
+</div>
+
+<!-- CHAPTER 3: ONCE UPON A TIME -->
+
+<div id="fairytale-world" class="fairytale-world hidden">
+
+    <div class="fairytale-stars">✦ ✧ ✦</div>
+
+    <div class="castle-icon">🏰</div>
+
+    <p class="fairytale-label">A KINGDOM BEYOND THE STARS</p>
+
+    <h2>Once Upon a Time...</h2>
+
+    <p class="fairytale-intro">
+        Every fairytale begins with a little magic.
+        Welcome to a kingdom where dreams become stories.
+    </p>
+
+    <div class="fairytale-places">
+
+        <button class="fairytale-card" data-place="castle">
+            <span>🏰</span>
+            <h3>The Royal Castle</h3>
+            <p>Discover the palace of dreams.</p>
+        </button>
+
+        <button class="fairytale-card" data-place="rose">
+            <span>🌹</span>
+            <h3>The Enchanted Rose</h3>
+            <p>A little garden of wonder.</p>
+        </button>
+
+        <button class="fairytale-card" data-place="ballroom">
+            <span>✨</span>
+            <h3>The Royal Ballroom</h3>
+            <p>Where the stars come to dance.</p>
+        </button>
+
+    </div>
+
+    <div id="fairytale-display" class="fairytale-display hidden">
+
+        <h3 id="fairytale-place-title"></h3>
+
+        <p id="fairytale-place-description"></p>
+
+        <button id="fairytale-close" class="magic-enter-button">
+            Return to the Kingdom
+        </button>
+
+    </div>
+
+    <div class="fairytale-quote">
+
+        <span>💫</span>
+
+        <p>
+            "Some stories are written in books.
+            Others are written in the stars."
+        </p>
+
+    </div>
+
+</div>
+
+<!-- CHAPTER 4: MULTIVERSE -->
+
+<div id="multiverse-world" class="multiverse-world hidden">
+
+    <div class="multiverse-portal">🌀</div>
+
+    <p class="multiverse-label">DIMENSIONAL ACCESS GRANTED</p>
+
+    <h2>Welcome to the Multiverse</h2>
+
+    <p class="multiverse-intro">
+        Countless universes. Countless possibilities.
+        One extraordinary adventure awaits.
+    </p>
+
+    <div class="dimension-grid">
+
+        <button class="dimension-card" data-dimension="spider">
+            <span>🕷️</span>
+            <h3>The Web Universe</h3>
+            <p>Fast, clever and full of surprises.</p>
+        </button>
+
+        <button class="dimension-card" data-dimension="genius">
+            <span>🤖</span>
+            <h3>The Genius Universe</h3>
+            <p>Where brilliant inventions come alive.</p>
+        </button>
+
+        <button class="dimension-card" data-dimension="chaos">
+            <span>💥</span>
+            <h3>The Chaos Universe</h3>
+            <p>Where absolutely anything can happen.</p>
+        </button>
+
+    </div>
+
+    <div id="dimension-display" class="dimension-display hidden">
+
+        <h3 id="dimension-title"></h3>
+
+        <p id="dimension-description"></p>
+
+        <button id="dimension-close" class="magic-enter-button">
+            Explore Another Dimension
+        </button>
+
+    </div>
+
+    <div class="hero-challenge">
+
+        <h3>⚡ Choose Your Superpower</h3>
+
+        <p>
+            Every hero has something extraordinary.
+            Which power would you choose?
+        </p>
+
+        <div class="hero-options">
+
+            <button class="hero-option" data-power="strength">
+                💪 Super Strength
+            </button>
+
+            <button class="hero-option" data-power="intelligence">
+                🧠 Super Intelligence
+            </button>
+
+            <button class="hero-option" data-power="speed">
+                ⚡ Super Speed
+            </button>
+
+        </div>
+
+        <p id="hero-result" class="hero-result"></p>
+
+    </div>
+
+    <div class="multiverse-footer">
+        <p>Different worlds. Different stories. Endless possibilities. 🌌</p>
+    </div>
+
+</div>
+
+
+<!-- CHAPTER 5: THE GOLDEN GARDEN -->
+
+<div id="golden-garden" class="hidden">
+
+    <div class="garden-intro">
+        <h2>🌻 Welcome to the Golden Garden 🌻</h2>
+
+        <p>
+            A little garden filled with golden sunshine,
+            beautiful flowers and tiny surprises.
+        </p>
+
+        <p>
+            Every sunflower has a little message waiting
+            just for you. Choose a flower and discover it!
+        </p>
+    </div>
+
+    <div class="sunflower-container">
+
+        <button class="sunflower-card" data-flower="sunshine">
+            <span class="flower-icon">🌻</span>
+            <span>Sunshine Flower</span>
+        </button>
+
+        <button class="sunflower-card" data-flower="smile">
+            <span class="flower-icon">🌼</span>
+            <span>Little Smile Flower</span>
+        </button>
+
+        <button class="sunflower-card" data-flower="magic">
+            <span class="flower-icon">✨</span>
+            <span>Magic Flower</span>
+        </button>
+
+        <button class="sunflower-card" data-flower="dreams">
+            <span class="flower-icon">🌷</span>
+            <span>Dream Flower</span>
+        </button>
+
+    </div>
+
+    <div id="flower-message" class="hidden">
+        <h3 id="flower-title"></h3>
+        <p id="flower-description"></p>
+
+        <button id="flower-close">
+            Close ✨
+        </button>
+    </div>
+
+    <p class="garden-ending">
+        "May your little world always have a
+        little sunshine." ☀️
+    </p>
+
+</div>
+<!-- END OF CHAPTER 5 -->
+
+
+<!-- CHAPTER 6: THE KINGDOM OF CATS -->
+
+<div id="cat-kingdom" class="hidden">
+
+    <div class="cat-kingdom-intro">
+
+        <h2>🐈 Welcome to the Kingdom of Cats 👑</h2>
+
+        <p>
+            Beyond the enchanted forest lies a tiny kingdom
+            ruled by fluffy paws, curious eyes and royal attitudes.
+        </p>
+
+        <p>
+            Meet the royal residents. Each one has a little
+            personality of their own!
+        </p>
+
+    </div>
+
+    <div class="cat-castle">
+        <div class="castle-icon">🏰</div>
+        <h3>The Royal Cat Castle</h3>
+        <p>Where every cat is royalty!</p>
+    </div>
+
+    <div class="royal-cats-container">
+
+        <button class="royal-cat-card" data-cat="king">
+            <span class="cat-icon">👑🐱</span>
+            <span class="cat-name">The Royal King</span>
+            <span class="cat-subtitle">The boss of the castle</span>
+        </button>
+
+        <button class="royal-cat-card" data-cat="wizard">
+            <span class="cat-icon">🪄🐈</span>
+            <span class="cat-name">The Magic Cat</span>
+            <span class="cat-subtitle">Keeper of little secrets</span>
+        </button>
+
+        <button class="royal-cat-card" data-cat="sleepy">
+            <span class="cat-icon">😴🐈</span>
+            <span class="cat-name">The Sleepy Prince</span>
+            <span class="cat-subtitle">Professional nap expert</span>
+        </button>
+
+        <button class="royal-cat-card" data-cat="mischief">
+            <span class="cat-icon">😼🐈</span>
+            <span class="cat-name">The Mischief Maker</span>
+            <span class="cat-subtitle">Probably up to something</span>
+        </button>
+
+    </div>
+
+    <div id="cat-character-display" class="hidden">
+
+        <h3 id="cat-character-title"></h3>
+
+        <p id="cat-character-description"></p>
+
+        <button id="cat-character-close">
+            Back to the Kingdom 🐾
+        </button>
+
+    </div>
+
+    <div class="cat-royal-quote">
+        "In this kingdom, tiny paws make the biggest adventures." 🐾
+    </div>
+
+</div>
+
+<!-- END OF CHAPTER 6 -->
+
+
+<!-- CHAPTER 7: THE COZY BOOKSHOP -->
+
+<div id="cozy-bookshop" class="hidden">
+
+    <div class="bookshop-intro">
+
+        <h2>📚 Welcome to the Cozy Bookshop ✨</h2>
+
+        <p>
+            Somewhere between the quiet shelves and glowing
+            lanterns is a little bookstore where every book
+            holds a new adventure.
+        </p>
+
+        <p>
+            Pick a book from the shelves and discover
+            the little surprise waiting inside!
+        </p>
+
+    </div>
+
+    <div class="bookshop-scene">
+
+        <div class="bookshop-lanterns">🏮 ✨ 🏮</div>
+
+        <h3>The Enchanted Bookshelf</h3>
+
+        <p>Every cover hides a different little world.</p>
+
+    </div>
+
+    <div class="cozy-books-container">
+
+        <button class="cozy-book-card" data-book="adventure">
+            <span class="cozy-book-icon">🗺️</span>
+            <span class="cozy-book-title">The Adventure Book</span>
+            <span class="cozy-book-subtitle">For curious explorers</span>
+        </button>
+
+        <button class="cozy-book-card" data-book="fairytale">
+            <span class="cozy-book-icon">👑</span>
+            <span class="cozy-book-title">The Fairytale Book</span>
+            <span class="cozy-book-subtitle">For dreamers</span>
+        </button>
+
+        <button class="cozy-book-card" data-book="mystery">
+            <span class="cozy-book-icon">🔮</span>
+            <span class="cozy-book-title">The Mystery Book</span>
+            <span class="cozy-book-subtitle">For curious minds</span>
+        </button>
+
+        <button class="cozy-book-card" data-book="friendship">
+            <span class="cozy-book-icon">💌</span>
+            <span class="cozy-book-title">The Friendship Book</span>
+            <span class="cozy-book-subtitle">For heartfelt stories</span>
+        </button>
+
+    </div>
+
+    <div id="cozy-book-display" class="hidden">
+
+        <h3 id="cozy-book-display-title"></h3>
+
+        <p id="cozy-book-display-description"></p>
+
+        <button id="cozy-book-close">
+            Return to the Bookshelf 📖
+        </button>
+
+    </div>
+
+    <div class="bookshop-ending">
+        "A room without books is like a sky without stars." ⭐
+    </div>
+
+</div>
+
+<!-- END OF CHAPTER 7 -->
+
+
+<!-- CHAPTER 8: A LETTER JUST FOR YOU -->
+
+<div id="final-letter" class="hidden">
+
+    <div class="letter-intro">
+
+        <h2>💌 A Letter Just for You</h2>
+
+        <p>
+            Some feelings are difficult to put into words,
+            but some letters deserve to be written anyway.
+        </p>
+
+        <p>
+            This little letter has been waiting for its reader.
+        </p>
+
+    </div>
+
+    <!-- ENVELOPE -->
+
+    <div id="envelope-section">
+
+        <div class="envelope-icon">💌</div>
+
+        <h3>A Special Letter for Ayeshu</h3>
+
+        <p>
+            Sealed with a little magic,
+            a little affection and lots of memories.
+        </p>
+
+        <button id="open-letter-button">
+            Open Your Letter ✨
+        </button>
+
+    </div>
+
+    <!-- LETTER CONTENT -->
+
+    <div id="letter-paper" class="hidden">
+
+        <div class="letter-decoration">🌻 ✨ 🌻</div>
+
+        <h2>Dear Ayeshu,</h2>
+
+        <div id="letter-text">
+
+            <p>
+                Suno,
+            </p>
+
+            <p>
+                Ayeshu, me apni har koshish karunga thume khush rakhne ke liye.
+                Thume nahi pata tum kitne special ho mere liye.
+                Thume khud ke bare me nahi pata, itne khubsurat ho na tum
+                jiska koi word nahi.
+            </p>
+
+            <p>
+                Masallah, tumhare har musibat, har pareshani me
+                har waqt tumhara saath dunga.
+                Thume kabhi akela nahi hone dunga.
+            </p>
+
+            <p>
+                Tumhara Gorilli hamesha tumhare saath hai
+                aur Gorilli aur Billu saath milkar
+                har cheez thik kar lenge, thik hai?
+            </p>
+
+            <p>
+                Aur zyada serious nahi hona, chulbule Billu! 😂
+            </p>
+
+        </div>
+
+        <div class="letter-signature">
+            <p>With lots of good wishes,</p>
+            <h3>Your Gorilli 🦍</h3>
+        </div>
+
+        <div class="letter-decoration">✨ 🌻 ✨</div>
+
+        <button id="finish-letter-button">
+            Finish Our Little Universe ✨
+        </button>
+
+    </div>
+
+    <!-- FINAL SURPRISE -->
+
+    <div id="final-surprise" class="hidden">
+
+        <div class="final-stars">✨ ⭐ 🌟 ⭐ ✨</div>
+
+        <h2>You Reached the End!</h2>
+
+        <h3>But the magic doesn't end here. 💛</h3>
+
+        <p>
+            Eight chapters, countless little surprises
+            and one little universe.
+        </p>
+
+        <p class="final-dedication">
+            Made with care, just for Ayeshu. 🌻
+        </p>
+
+        <div class="final-stars">🌟 ✨ 🌻 ✨ 🌟</div>
+
+    </div>
+
+</div>
+
+<!-- END OF CHAPTER 8 -->
+
+</section>    
+
+<!-- BEAUTIFUL MUSIC PLAYER -->
+
+<div id="music-player">
+
+    <button id="music-toggle" type="button">
+        <span id="music-icon">♫</span>
+        <span id="music-label">Play Music</span>
+    </button>
+
+    <p id="music-status" class="music-status" role="status" aria-live="polite"></p>
+
+    <audio id="background-music" loop></audio>
+
+</div>
+
+<!-- END MUSIC PLAYER -->
+
+<script src="script.js"></script>
+
+</body>
+</html>
