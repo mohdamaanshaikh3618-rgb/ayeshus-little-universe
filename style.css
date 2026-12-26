@@ -1,0 +1,1876 @@
+/* ==============================
+   BASIC WEBSITE SETTINGS
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at top, #54243d, transparent 45%),
+        linear-gradient(135deg, #130d20, #261020, #100d1d);
+
+    color: #fff4e5;
+    font-family: Georgia, "Times New Roman", serif;
+    overflow-x: hidden;
+}
+
+
+/* ==============================
+   BACKGROUND STARS
+================================ */
+
+.stars {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+
+    background-image:
+        radial-gradient(2px 2px at 20% 30%, #ffe7a3 50%, transparent),
+        radial-gradient(2px 2px at 70% 20%, #fff4d0 50%, transparent),
+        radial-gradient(3px 3px at 40% 80%, #f5c76b 50%, transparent),
+        radial-gradient(2px 2px at 85% 70%, #ffe7a3 50%, transparent),
+        radial-gradient(2px 2px at 10% 75%, #fff4d0 50%, transparent);
+
+    background-size: 350px 350px;
+    animation: starMove 12s linear infinite;
+}
+
+@keyframes starMove {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-100px);
+    }
+}
+
+
+/* ==============================
+   OPENING SCREEN
+================================ */
+
+.opening-screen {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    padding: 50px 20px;
+    text-align: center;
+
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+}
+
+.library-glow {
+    position: absolute;
+    width: 350px;
+    height: 350px;
+
+    background: #c17b37;
+    opacity: 0.12;
+    filter: blur(100px);
+    border-radius: 50%;
+
+    z-index: -1;
+}
+
+.small-heading {
+    color: #e9bd75;
+    font-size: 12px;
+    letter-spacing: 5px;
+    margin-bottom: 22px;
+}
+
+.opening-screen h1 {
+    color: #f5d69a;
+    font-size: clamp(38px, 7vw, 75px);
+    line-height: 1.15;
+
+    text-shadow: 0 0 25px #d79c4e55;
+}
+
+.subtitle {
+    color: #e7c9b1;
+    font-size: clamp(15px, 2.5vw, 21px);
+    font-style: italic;
+    margin-top: 18px;
+}
+
+.golden-line {
+    width: 110px;
+    height: 2px;
+    background: #d9a85c;
+    margin: 30px auto;
+    box-shadow: 0 0 15px #e9bd75;
+}
+
+
+/* ==============================
+   FLOATING BOOKS
+================================ */
+
+.floating-books {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin-bottom: 30px;
+}
+
+.floating-books span {
+    font-size: 42px;
+    display: inline-block;
+    animation: float 3s ease-in-out infinite;
+}
+
+.floating-books span:nth-child(2) {
+    animation-delay: 0.5s;
+}
+
+.floating-books span:nth-child(3) {
+    animation-delay: 1s;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0) rotate(-5deg);
+    }
+
+    50% {
+        transform: translateY(-15px) rotate(5deg);
+    }
+}
+
+
+/* ==============================
+   WELCOME BOOK
+================================ */
+
+.welcome-book {
+    max-width: 550px;
+    padding: 25px;
+
+    background: #ffffff0b;
+    border: 1px solid #d9a85c66;
+    border-radius: 15px;
+
+    backdrop-filter: blur(10px);
+    box-shadow: 0 10px 35px #00000030;
+}
+
+.book-icon {
+    font-size: 35px;
+}
+
+.welcome-book p {
+    color: #f4e1cd;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-top: 12px;
+}
+
+.invitation {
+    color: #f2d5b6;
+    margin-top: 30px;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+
+/* ==============================
+   MAGIC BUTTON
+================================ */
+
+.magic-button {
+    margin-top: 30px;
+    padding: 16px 30px;
+
+    color: #291628;
+    background: linear-gradient(135deg, #f4d28e, #c88b43);
+
+    border: none;
+    border-radius: 40px;
+
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+
+    box-shadow: 0 0 25px #d9a85c55;
+    transition: 0.3s ease;
+}
+
+.magic-button:hover {
+    transform: translateY(-4px) scale(1.04);
+    box-shadow: 0 0 35px #e8bd79aa;
+}
+
+.bottom-note {
+    margin-top: 50px;
+    color: #bda6a6;
+    font-size: 13px;
+}
+
+
+/* ==============================
+   LIBRARY SCREEN
+================================ */
+
+.library-screen {
+    min-height: 100vh;
+    position: relative;
+    z-index: 1;
+
+    padding: 75px 7%;
+    text-align: center;
+
+    animation: appear 1s ease;
+}
+
+.library-screen h2 {
+    color: #f5d69a;
+    font-size: clamp(35px, 5vw, 55px);
+    margin-bottom: 18px;
+}
+
+.library-description {
+    max-width: 600px;
+    margin: 0 auto 45px;
+
+    color: #e7c9b1;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+
+/* ==============================
+   CHAPTER BOOKS
+================================ */
+
+.books-container {
+    max-width: 1100px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.chapter-book {
+    padding: 30px 20px;
+
+    background: linear-gradient(145deg, #4b273b, #29172c);
+    border: 1px solid #d9a85c66;
+    border-radius: 15px;
+
+    box-shadow: 0 10px 30px #00000035;
+    transition: 0.3s ease;
+}
+
+.chapter-book:hover {
+    transform: translateY(-7px);
+    border-color: #f5d69a;
+    box-shadow: 0 12px 35px #d9a85c30;
+}
+
+.chapter-book span {
+    font-size: 42px;
+}
+
+.chapter-book h3 {
+    color: #f5d69a;
+    margin: 18px 0 10px;
+    font-size: 20px;
+}
+
+.chapter-book p {
+    color: #e7c9b1;
+    line-height: 1.6;
+}
+
+.library-footer {
+    color: #e9bd75;
+    margin-top: 50px;
+    font-style: italic;
+}
+
+
+/* ==============================
+   SCREEN VISIBILITY
+================================ */
+
+.hidden {
+    display: none;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* ==============================
+   MOBILE RESPONSIVENESS
+================================ */
+
+@media (max-width: 650px) {
+
+    .opening-screen {
+        padding: 45px 18px;
+    }
+
+    .small-heading {
+        letter-spacing: 3px;
+        font-size: 10px;
+    }
+
+    .welcome-book {
+        padding: 20px;
+    }
+
+    .welcome-book p {
+        font-size: 15px;
+    }
+
+    .books-container {
+        grid-template-columns: 1fr;
+    }
+
+    .library-screen {
+        padding: 55px 20px;
+    }
+
+    .chapter-book {
+        padding: 25px 15px;
+    }
+}
+
+/* CLICKABLE MAGICAL BOOKS */
+
+.chapter-book {
+    cursor: pointer;
+    width: 100%;
+    border: 1px solid rgba(255, 215, 130, 0.35);
+    font-family: inherit;
+    color: #fff3d6;
+    text-align: center;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                border-color 0.3s ease;
+}
+
+.chapter-book:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 0 25px rgba(255, 200, 100, 0.3);
+    border-color: #ffd36a;
+}
+
+.chapter-book:focus-visible,
+.back-button:focus-visible {
+    outline: 2px solid #ffd36a;
+    outline-offset: 4px;
+}
+
+.book-icon {
+    display: block;
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+/* CHAPTER SCREEN */
+
+.chapter-screen {
+    min-height: 100vh;
+    padding: 35px 20px;
+    text-align: center;
+    background:
+        radial-gradient(
+            circle at top,
+            rgba(116, 44, 75, 0.65),
+            transparent 55%
+        ),
+        linear-gradient(135deg, #180d25, #351020, #160d22);
+    color: #fff1d6;
+    animation: chapterFade 0.7s ease;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.back-button {
+    display: block;
+    margin: 0 auto 50px 0;
+    padding: 12px 20px;
+    border: 1px solid #d9ae63;
+    border-radius: 25px;
+    background: rgba(255, 255, 255, 0.08);
+    color: #ffe2a0;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.back-button:hover {
+    background: rgba(255, 215, 130, 0.2);
+    transform: translateX(-4px);
+}
+
+.chapter-content {
+    max-width: 750px;
+    margin: 50px auto;
+    padding: 45px 25px;
+    border: 1px solid rgba(255, 215, 130, 0.35);
+    border-radius: 22px;
+    background: rgba(255, 255, 255, 0.05);
+    box-shadow: 0 0 40px rgba(255, 190, 90, 0.08);
+}
+
+.chapter-icon {
+    font-size: 65px;
+    margin-bottom: 20px;
+    animation: chapterFloat 3s ease-in-out infinite;
+}
+
+.chapter-content h2 {
+    color: #ffdc91;
+    font-size: clamp(28px, 5vw, 43px);
+    margin-bottom: 20px;
+}
+
+.chapter-content p {
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+.chapter-divider {
+    color: #f5c66c;
+    font-size: 25px;
+    margin: 30px 0;
+    letter-spacing: 12px;
+}
+
+.coming-soon {
+    color: #d8c2d0;
+    font-style: italic;
+}
+
+@keyframes chapterFade {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes chapterFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+    .chapter-content {
+        padding: 35px 18px;
+        margin: 25px auto;
+    }
+
+    .chapter-icon {
+        font-size: 52px;
+    }
+
+    .back-button {
+        margin-bottom: 30px;
+    }
+}
+/* CHAPTER 1: MAGICAL ENTRANCE */
+
+#chapter-screen.magical-entrance {
+    background:
+        radial-gradient(ellipse at center, #573044 0%, #251329 55%, #100b1c 100%);
+}
+
+#chapter-screen.magical-entrance .chapter-content {
+    max-width: 850px;
+    border: 1px solid rgba(255, 215, 130, 0.55);
+    background: rgba(20, 10, 30, 0.75);
+    box-shadow: 0 0 60px rgba(255, 190, 90, 0.13);
+}
+
+.entrance-story {
+    padding: 15px 5px;
+}
+
+.story-book {
+    font-size: 75px;
+    margin: 20px 0;
+    animation: magicalBookFloat 3s ease-in-out infinite;
+    filter: drop-shadow(0 0 18px rgba(255, 210, 110, 0.6));
+}
+
+.story-line {
+    color: #f5dfc1;
+    font-size: 18px;
+    line-height: 2;
+    margin: 25px auto;
+    max-width: 650px;
+    opacity: 0;
+    animation: storyAppear 1s ease forwards;
+}
+
+.story-line:nth-of-type(2) {
+    animation-delay: 1s;
+}
+
+.story-line:nth-of-type(3) {
+    animation-delay: 2s;
+}
+
+.visitor-message {
+    color: #ffd477;
+    font-size: clamp(20px, 4vw, 29px);
+    line-height: 1.6;
+    margin-top: 40px;
+    opacity: 0;
+    animation: storyAppear 1.2s ease 3s forwards;
+    text-shadow: 0 0 15px rgba(255, 205, 100, 0.4);
+}
+
+@keyframes magicalBookFloat {
+    0%, 100% {
+        transform: translateY(0) rotate(-2deg);
+    }
+
+    50% {
+        transform: translateY(-15px) rotate(2deg);
+    }
+}
+
+@keyframes storyAppear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MAGICAL LIBRARY BUTTON */
+
+.magic-enter-button {
+    display: block;
+    margin: 35px auto 10px;
+    padding: 16px 32px;
+    border: 1px solid #ffe0a0;
+    border-radius: 40px;
+    background: linear-gradient(135deg, #8b294e, #c28a42);
+    color: #fff7e8;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 20px rgba(255, 205, 110, 0.25);
+    transition: 0.3s ease;
+    opacity: 0;
+    animation: storyAppear 1s ease 4s forwards;
+}
+
+.magic-enter-button:hover {
+    transform: scale(1.06);
+    box-shadow: 0 0 35px rgba(255, 205, 110, 0.6);
+}
+
+.magic-enter-button:focus-visible {
+    outline: 2px solid #ffe0a0;
+    outline-offset: 5px;
+}
+
+/* CHAPTER 2: SCHOOL OF MAGIC */
+
+#chapter-screen.magic-academy {
+    background:
+        radial-gradient(ellipse at top, #263e70, transparent 65%),
+        linear-gradient(140deg, #10152d, #24152f, #111326);
+}
+
+.magic-school {
+    max-width: 950px;
+    margin: 30px auto;
+    padding: 25px;
+    text-align: center;
+}
+
+.academy-symbol {
+    font-size: 75px;
+    filter: drop-shadow(0 0 20px #e9c46a);
+    animation: magicalBookFloat 3s ease-in-out infinite;
+}
+
+.academy-label {
+    color: #e8c779;
+    letter-spacing: 5px;
+    font-size: 12px !important;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.magic-school h2 {
+    color: #f4d58d;
+    font-size: clamp(27px, 5vw, 42px);
+    margin: 15px 0;
+}
+
+.academy-intro {
+    max-width: 650px;
+    margin: 15px auto 35px;
+    line-height: 1.8;
+    color: #e6d9f1;
+}
+
+.magic-lessons {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin: 30px 0;
+}
+
+.lesson-card {
+    padding: 25px 15px;
+    border: 1px solid rgba(237, 204, 126, 0.4);
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.07);
+    color: #fff0d0;
+    font-family: inherit;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.lesson-card:hover {
+    transform: translateY(-8px);
+    background: rgba(255, 255, 255, 0.13);
+    box-shadow: 0 0 25px rgba(233, 196, 106, 0.2);
+}
+
+.lesson-card span {
+    font-size: 42px;
+}
+
+.lesson-card h3 {
+    color: #f4d58d;
+    margin: 15px 0 10px;
+}
+
+.lesson-card p {
+    line-height: 1.6;
+}
+
+.lesson-display {
+    margin: 30px auto;
+    padding: 25px;
+    border: 1px solid #d7b56d;
+    border-radius: 18px;
+    background: rgba(12, 16, 39, 0.8);
+}
+
+.lesson-display h3 {
+    color: #f4d58d;
+    font-size: 24px;
+}
+
+.lesson-display p {
+    line-height: 1.8;
+}
+
+.spell-challenge {
+    margin: 45px auto 20px;
+    padding: 30px 20px;
+    border-radius: 20px;
+    border: 1px solid rgba(237, 204, 126, 0.35);
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.spell-challenge h3 {
+    color: #f4d58d;
+}
+
+.spell-options {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.spell-option {
+    padding: 13px 20px;
+    border: 1px solid #d7b56d;
+    border-radius: 30px;
+    background: #30213c;
+    color: #fff0d0;
+    font-family: inherit;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.spell-option:hover {
+    background: #61416a;
+    transform: scale(1.05);
+}
+
+.spell-result {
+    color: #f4d58d;
+    font-weight: bold;
+    margin-top: 20px;
+    line-height: 1.7;
+}
+
+.lesson-card:focus-visible,
+.spell-option:focus-visible {
+    outline: 2px solid #f4d58d;
+    outline-offset: 4px;
+}
+
+@media (max-width: 650px) {
+    .magic-lessons {
+        grid-template-columns: 1fr;
+    }
+
+    .magic-school {
+        padding: 12px;
+    }
+}
+
+/* CHAPTER 3: FAIRYTALE KINGDOM */
+
+#chapter-screen.fairytale-theme {
+    background:
+        radial-gradient(ellipse at top, #78404f, transparent 65%),
+        linear-gradient(145deg, #24101f, #512535, #180f25);
+}
+
+.fairytale-world {
+    max-width: 1000px;
+    margin: 25px auto;
+    padding: 25px;
+    text-align: center;
+    color: #fff0dc;
+}
+
+.fairytale-stars {
+    color: #ffdb91;
+    font-size: 25px;
+    letter-spacing: 15px;
+    animation: fairytaleGlow 3s infinite alternate;
+}
+
+.castle-icon {
+    font-size: 85px;
+    margin: 20px;
+    filter: drop-shadow(0 0 20px rgba(255, 211, 120, 0.6));
+    animation: magicalBookFloat 4s ease-in-out infinite;
+}
+
+.fairytale-label {
+    color: #f3cb8c;
+    letter-spacing: 5px;
+    font-size: 12px !important;
+    font-weight: bold;
+}
+
+.fairytale-world h2 {
+    font-size: clamp(30px, 5vw, 48px);
+    color: #ffdda2;
+    margin: 18px 0;
+    text-shadow: 0 0 20px rgba(255, 200, 120, 0.3);
+}
+
+.fairytale-intro {
+    max-width: 650px;
+    margin: 15px auto 35px;
+    line-height: 1.9;
+    color: #f2dce0;
+}
+
+.fairytale-places {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin: 35px 0;
+}
+
+.fairytale-card {
+    padding: 28px 15px;
+    border: 1px solid rgba(255, 210, 150, 0.4);
+    border-radius: 20px;
+    background: linear-gradient(
+        145deg,
+        rgba(125, 55, 78, 0.55),
+        rgba(40, 20, 40, 0.85)
+    );
+    color: #fff0dc;
+    font-family: inherit;
+    cursor: pointer;
+    transition: 0.35s ease;
+}
+
+.fairytale-card:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 0 30px rgba(255, 190, 120, 0.25);
+    border-color: #ffdda2;
+}
+
+.fairytale-card span {
+    font-size: 45px;
+}
+
+.fairytale-card h3 {
+    color: #ffdda2;
+    margin: 15px 0;
+}
+
+.fairytale-card p {
+    line-height: 1.7;
+}
+
+.fairytale-display {
+    margin: 30px auto;
+    padding: 28px;
+    border-radius: 20px;
+    border: 1px solid #dcae79;
+    background: rgba(30, 12, 29, 0.8);
+}
+
+.fairytale-display h3 {
+    color: #ffdda2;
+    font-size: 25px;
+}
+
+.fairytale-display p {
+    line-height: 1.8;
+}
+
+.fairytale-quote {
+    max-width: 650px;
+    margin: 50px auto 15px;
+    padding: 25px;
+    border-top: 1px solid rgba(255, 210, 150, 0.3);
+    border-bottom: 1px solid rgba(255, 210, 150, 0.3);
+}
+
+.fairytale-quote span {
+    font-size: 35px;
+}
+
+.fairytale-quote p {
+    color: #ffdda2;
+    font-style: italic;
+    font-size: 19px;
+    line-height: 1.8;
+}
+
+@keyframes fairytaleGlow {
+    from {
+        opacity: 0.55;
+        text-shadow: 0 0 5px #ffd78b;
+    }
+
+    to {
+        opacity: 1;
+        text-shadow: 0 0 20px #ffd78b;
+    }
+}
+
+@media (max-width: 650px) {
+    .fairytale-places {
+        grid-template-columns: 1fr;
+    }
+
+    .fairytale-world {
+        padding: 12px;
+    }
+}
+
+/* CHAPTER 4: MULTIVERSE */
+
+#chapter-screen.multiverse-theme {
+    background:
+        radial-gradient(circle at 50% 20%, #422b79, transparent 55%),
+        linear-gradient(145deg, #100d25, #20153e, #10172c);
+}
+
+.multiverse-world {
+    max-width: 1000px;
+    margin: 25px auto;
+    padding: 25px;
+    text-align: center;
+    color: #f5eaff;
+}
+
+.multiverse-portal {
+    font-size: 85px;
+    margin: 20px;
+    animation: portalSpin 12s linear infinite;
+    filter: drop-shadow(0 0 25px #a98aff);
+}
+
+.multiverse-label {
+    color: #c8aaff;
+    letter-spacing: 5px;
+    font-size: 12px !important;
+    font-weight: bold;
+}
+
+.multiverse-world h2 {
+    color: #d7c1ff;
+    font-size: clamp(30px, 5vw, 45px);
+    margin: 18px 0;
+    text-shadow: 0 0 20px rgba(160, 120, 255, 0.5);
+}
+
+.multiverse-intro {
+    max-width: 650px;
+    margin: 15px auto 35px;
+    line-height: 1.9;
+}
+
+.dimension-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin: 35px 0;
+}
+
+.dimension-card {
+    padding: 28px 15px;
+    border: 1px solid rgba(175, 140, 255, 0.45);
+    border-radius: 20px;
+    background: linear-gradient(
+        145deg,
+        rgba(80, 50, 140, 0.5),
+        rgba(20, 20, 55, 0.9)
+    );
+    color: #f5eaff;
+    font-family: inherit;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.dimension-card:hover {
+    transform: translateY(-9px);
+    border-color: #c8aaff;
+    box-shadow: 0 0 30px rgba(170, 130, 255, 0.3);
+}
+
+.dimension-card span {
+    font-size: 45px;
+}
+
+.dimension-card h3 {
+    color: #d7c1ff;
+    margin: 15px 0;
+}
+
+.dimension-card p {
+    line-height: 1.7;
+}
+
+.dimension-display {
+    margin: 30px auto;
+    padding: 28px;
+    border: 1px solid #a98aff;
+    border-radius: 20px;
+    background: rgba(15, 12, 40, 0.85);
+}
+
+.dimension-display h3 {
+    color: #d7c1ff;
+    font-size: 25px;
+}
+
+.dimension-display p {
+    line-height: 1.8;
+}
+
+.hero-challenge {
+    margin: 45px auto 20px;
+    padding: 30px 20px;
+    border: 1px solid rgba(175, 140, 255, 0.35);
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.04);
+}
+
+.hero-challenge h3 {
+    color: #d7c1ff;
+    font-size: 23px;
+}
+
+.hero-options {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.hero-option {
+    padding: 13px 20px;
+    border: 1px solid #a98aff;
+    border-radius: 30px;
+    background: #241b49;
+    color: #f5eaff;
+    font-family: inherit;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.hero-option:hover {
+    background: #493579;
+    transform: scale(1.05);
+}
+
+.hero-result {
+    color: #d7c1ff;
+    font-weight: bold;
+    line-height: 1.8;
+    margin-top: 22px;
+}
+
+.multiverse-footer {
+    margin: 45px auto 15px;
+    color: #c8aaff;
+    font-style: italic;
+}
+
+@keyframes portalSpin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (max-width: 650px) {
+    .dimension-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .multiverse-world {
+        padding: 12px;
+    }
+}
+
+
+/* =================================
+   CHAPTER 5: THE GOLDEN GARDEN
+================================= */
+
+.garden-theme {
+    background:
+        radial-gradient(circle at top, #66501c, #211b13 65%, #100e0b);
+}
+
+#golden-garden {
+    width: 100%;
+    text-align: center;
+    padding: 25px 15px;
+    color: #fff4d2;
+}
+
+.garden-intro {
+    max-width: 700px;
+    margin: 0 auto 35px;
+}
+
+.garden-intro h2 {
+    color: #ffd76a;
+    font-size: 2rem;
+    margin-bottom: 15px;
+    text-shadow: 0 0 15px rgba(255, 204, 75, 0.5);
+}
+
+.garden-intro p {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: #f8e9c1;
+}
+
+.sunflower-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    max-width: 650px;
+    margin: 30px auto;
+}
+
+.sunflower-card {
+    background: linear-gradient(145deg, #76521c, #392c18);
+    border: 1px solid #e8bd59;
+    border-radius: 18px;
+    padding: 25px 15px;
+    color: #fff4d2;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.sunflower-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 0 22px rgba(255, 208, 90, 0.35);
+}
+
+.flower-icon {
+    display: block;
+    font-size: 3rem;
+    margin-bottom: 12px;
+}
+
+#flower-message {
+    max-width: 550px;
+    margin: 30px auto;
+    padding: 25px;
+    border: 1px solid #e8bd59;
+    border-radius: 18px;
+    background: rgba(60, 43, 18, 0.9);
+    animation: flowerAppear 0.4s ease;
+}
+
+#flower-message h3 {
+    color: #ffd76a;
+    margin-bottom: 12px;
+}
+
+#flower-message p {
+    line-height: 1.8;
+    color: #fff4d2;
+}
+
+#flower-close {
+    margin-top: 15px;
+    padding: 10px 22px;
+    border: none;
+    border-radius: 25px;
+    background: #e8bd59;
+    color: #30200c;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.garden-ending {
+    margin-top: 40px;
+    color: #ffdc85;
+    font-style: italic;
+    font-size: 1.1rem;
+}
+
+@keyframes flowerAppear {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 500px) {
+    .sunflower-container {
+        grid-template-columns: 1fr;
+    }
+
+    .garden-intro h2 {
+        font-size: 1.6rem;
+    }
+}
+
+
+/* =================================
+   CHAPTER 6: THE KINGDOM OF CATS
+================================= */
+
+.cat-kingdom-theme {
+    background:
+        radial-gradient(circle at top, #49305f, #20162d 65%, #100d18);
+}
+
+#cat-kingdom {
+    width: 100%;
+    text-align: center;
+    padding: 25px 15px;
+    color: #f8edff;
+}
+
+.cat-kingdom-intro {
+    max-width: 700px;
+    margin: 0 auto 30px;
+}
+
+.cat-kingdom-intro h2 {
+    color: #e6c5ff;
+    font-size: 2rem;
+    margin-bottom: 15px;
+    text-shadow: 0 0 15px rgba(211, 160, 255, 0.5);
+}
+
+.cat-kingdom-intro p {
+    color: #eadcf5;
+    line-height: 1.8;
+    font-size: 1.05rem;
+}
+
+.cat-castle {
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 25px;
+    border: 1px solid #c89be8;
+    border-radius: 20px;
+    background: rgba(73, 48, 95, 0.55);
+}
+
+.castle-icon {
+    font-size: 4rem;
+    margin-bottom: 10px;
+}
+
+.cat-castle h3 {
+    color: #e6c5ff;
+    margin-bottom: 8px;
+}
+
+.cat-castle p {
+    color: #eadcf5;
+}
+
+.royal-cats-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    max-width: 700px;
+    margin: 35px auto;
+}
+
+.royal-cat-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 25px 15px;
+    border: 1px solid #c89be8;
+    border-radius: 20px;
+    background: linear-gradient(145deg, #563b70, #30203f);
+    color: #fff;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.royal-cat-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 0 22px rgba(205, 157, 255, 0.35);
+}
+
+.cat-icon {
+    font-size: 3rem;
+}
+
+.cat-name {
+    color: #f0d5ff;
+    font-weight: bold;
+    font-size: 1.05rem;
+}
+
+.cat-subtitle {
+    color: #e0cde9;
+    font-size: 0.9rem;
+}
+
+#cat-character-display {
+    max-width: 550px;
+    margin: 30px auto;
+    padding: 25px;
+    border: 1px solid #c89be8;
+    border-radius: 18px;
+    background: rgba(53, 35, 69, 0.95);
+    animation: catAppear 0.4s ease;
+}
+
+#cat-character-display h3 {
+    color: #e6c5ff;
+    margin-bottom: 12px;
+}
+
+#cat-character-display p {
+    line-height: 1.8;
+    color: #f5eaff;
+}
+
+#cat-character-close {
+    margin-top: 15px;
+    padding: 11px 22px;
+    border: none;
+    border-radius: 25px;
+    background: #d6adf2;
+    color: #291a36;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.cat-royal-quote {
+    margin: 40px auto 15px;
+    color: #e6c5ff;
+    font-size: 1.05rem;
+    font-style: italic;
+}
+
+@keyframes catAppear {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 500px) {
+    .royal-cats-container {
+        grid-template-columns: 1fr;
+    }
+
+    .cat-kingdom-intro h2 {
+        font-size: 1.6rem;
+    }
+}
+
+
+/* =================================
+   CHAPTER 7: THE COZY BOOKSHOP
+================================= */
+
+.bookshop-theme {
+    background:
+        radial-gradient(circle at top, #68452f, #2c1d1b 65%, #120e0d);
+}
+
+#cozy-bookshop {
+    width: 100%;
+    text-align: center;
+    padding: 25px 15px;
+    color: #fff0dc;
+}
+
+.bookshop-intro {
+    max-width: 700px;
+    margin: 0 auto 30px;
+}
+
+.bookshop-intro h2 {
+    color: #ffd69a;
+    font-size: 2rem;
+    margin-bottom: 15px;
+    text-shadow: 0 0 15px rgba(255, 190, 110, 0.45);
+}
+
+.bookshop-intro p {
+    color: #f4dfc8;
+    line-height: 1.8;
+    font-size: 1.05rem;
+}
+
+.bookshop-scene {
+    max-width: 550px;
+    margin: 30px auto;
+    padding: 28px 20px;
+    border: 1px solid #c99865;
+    border-radius: 20px;
+    background: linear-gradient(145deg, #563927, #302019);
+    box-shadow: 0 0 25px rgba(255, 178, 95, 0.12);
+}
+
+.bookshop-lanterns {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    animation: lanternGlow 3s ease-in-out infinite alternate;
+}
+
+.bookshop-scene h3 {
+    color: #ffd69a;
+    margin-bottom: 10px;
+}
+
+.bookshop-scene p {
+    color: #f4dfc8;
+}
+
+.cozy-books-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    max-width: 700px;
+    margin: 35px auto;
+}
+
+.cozy-book-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 25px 15px;
+    border: 1px solid #c99865;
+    border-radius: 18px;
+    background: linear-gradient(145deg, #67452f, #38251d);
+    color: #fff0dc;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cozy-book-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 0 22px rgba(255, 190, 110, 0.3);
+}
+
+.cozy-book-icon {
+    font-size: 3rem;
+}
+
+.cozy-book-title {
+    color: #ffd69a;
+    font-weight: bold;
+    font-size: 1.05rem;
+}
+
+.cozy-book-subtitle {
+    color: #ead3bb;
+    font-size: 0.9rem;
+}
+
+#cozy-book-display {
+    max-width: 550px;
+    margin: 30px auto;
+    padding: 25px;
+    border: 1px solid #c99865;
+    border-radius: 18px;
+    background: rgba(57, 37, 27, 0.95);
+    animation: bookAppear 0.4s ease;
+}
+
+#cozy-book-display h3 {
+    color: #ffd69a;
+    margin-bottom: 12px;
+}
+
+#cozy-book-display p {
+    line-height: 1.8;
+    color: #fff0dc;
+}
+
+#cozy-book-close {
+    margin-top: 15px;
+    padding: 11px 22px;
+    border: none;
+    border-radius: 25px;
+    background: #e9bd89;
+    color: #38251d;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.bookshop-ending {
+    margin: 40px auto 15px;
+    color: #ffd69a;
+    font-size: 1.05rem;
+    font-style: italic;
+}
+
+@keyframes lanternGlow {
+    from {
+        text-shadow: 0 0 5px #ffc875;
+    }
+
+    to {
+        text-shadow: 0 0 22px #ffb84d;
+    }
+}
+
+@keyframes bookAppear {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 500px) {
+    .cozy-books-container {
+        grid-template-columns: 1fr;
+    }
+
+    .bookshop-intro h2 {
+        font-size: 1.6rem;
+    }
+}
+
+
+/* =================================
+   CHAPTER 8: A LETTER JUST FOR YOU
+================================= */
+
+.final-letter-theme {
+    background:
+        radial-gradient(circle at top, #612b3c, #281722 65%, #100c12);
+}
+
+#final-letter {
+    width: 100%;
+    text-align: center;
+    padding: 25px 15px;
+    color: #fff0e8;
+}
+
+.letter-intro {
+    max-width: 700px;
+    margin: 0 auto 35px;
+}
+
+.letter-intro h2 {
+    color: #ffd4a8;
+    font-size: 2rem;
+    margin-bottom: 15px;
+    text-shadow: 0 0 15px rgba(255, 184, 150, 0.45);
+}
+
+.letter-intro p {
+    color: #f3dce0;
+    line-height: 1.8;
+    font-size: 1.05rem;
+}
+
+#envelope-section {
+    max-width: 550px;
+    margin: 35px auto;
+    padding: 35px 20px;
+    border: 1px solid #d69b91;
+    border-radius: 22px;
+    background: linear-gradient(145deg, #71394a, #39202e);
+    box-shadow: 0 0 30px rgba(255, 165, 165, 0.12);
+}
+
+.envelope-icon {
+    font-size: 5rem;
+    margin-bottom: 15px;
+    animation: envelopeFloat 3s ease-in-out infinite;
+}
+
+#envelope-section h3 {
+    color: #ffd4a8;
+    margin-bottom: 12px;
+}
+
+#envelope-section p {
+    color: #f3dce0;
+    line-height: 1.8;
+}
+
+#open-letter-button,
+#finish-letter-button {
+    margin-top: 20px;
+    padding: 13px 25px;
+    border: 1px solid #ffd4a8;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #f1c18e, #d99a83);
+    color: #39202e;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#open-letter-button:hover,
+#finish-letter-button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 20px rgba(255, 212, 168, 0.4);
+}
+
+/* LETTER PAPER */
+
+#letter-paper {
+    max-width: 750px;
+    margin: 35px auto;
+    padding: 35px 30px;
+    border: 2px solid #d8b77e;
+    border-radius: 8px;
+    background: linear-gradient(145deg, #fff6e8, #f1dfc4);
+    color: #563344;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.3);
+    text-align: left;
+    animation: letterAppear 0.8s ease;
+}
+
+.letter-decoration {
+    text-align: center;
+    font-size: 1.5rem;
+    margin: 10px 0 25px;
+}
+
+#letter-paper > h2 {
+    color: #8d405a;
+    font-family: Georgia, serif;
+    font-size: 2rem;
+    margin-bottom: 25px;
+}
+
+#letter-text p {
+    color: #563344;
+    font-family: Georgia, serif;
+    font-size: 1.08rem;
+    line-height: 2;
+    margin-bottom: 20px;
+}
+
+.letter-signature {
+    text-align: right;
+    margin-top: 35px;
+    color: #704052;
+}
+
+.letter-signature h3 {
+    color: #963f61;
+    font-family: Georgia, serif;
+    font-size: 1.4rem;
+    margin-top: 8px;
+}
+
+#finish-letter-button {
+    display: block;
+    margin: 30px auto 10px;
+}
+
+/* FINAL SURPRISE */
+
+#final-surprise {
+    max-width: 700px;
+    margin: 35px auto;
+    padding: 35px 20px;
+    border: 1px solid #e7c17b;
+    border-radius: 22px;
+    background: linear-gradient(145deg, #603449, #302035);
+    color: #fff0e8;
+    animation: letterAppear 1s ease;
+}
+
+#final-surprise h2 {
+    color: #ffd4a8;
+    font-size: 2rem;
+    margin: 20px 0;
+}
+
+#final-surprise h3 {
+    color: #f5c5d0;
+    margin-bottom: 18px;
+}
+
+#final-surprise p {
+    line-height: 1.8;
+    margin: 12px 0;
+}
+
+.final-dedication {
+    color: #ffd4a8;
+    font-size: 1.15rem;
+    font-style: italic;
+}
+
+.final-stars {
+    font-size: 2rem;
+    margin: 20px 0;
+    animation: starsGlow 2s ease-in-out infinite alternate;
+}
+
+/* ANIMATIONS */
+
+@keyframes envelopeFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes letterAppear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes starsGlow {
+    from {
+        opacity: 0.65;
+        transform: scale(1);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1.08);
+    }
+}
+
+/* MOBILE DESIGN */
+
+@media (max-width: 500px) {
+
+    .letter-intro h2 {
+        font-size: 1.6rem;
+    }
+
+    #letter-paper {
+        padding: 25px 18px;
+    }
+
+    #letter-paper > h2 {
+        font-size: 1.7rem;
+    }
+
+    #letter-text p {
+        font-size: 1rem;
+    }
+
+    #final-surprise h2 {
+        font-size: 1.6rem;
+    }
+
+}
+
+/* BEAUTIFUL MUSIC PLAYER */
+
+#music-player {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    z-index: 9999;
+}
+
+#music-toggle {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 13px 22px;
+
+    border: 1px solid #e7c477;
+    border-radius: 40px;
+
+    background: linear-gradient(135deg, #50152f, #25112f);
+    color: #ffe5a3;
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow: 0 5px 22px rgba(0, 0, 0, 0.35);
+    transition: 0.3s ease;
+}
+
+#music-toggle:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 18px rgba(255, 215, 130, 0.4);
+}
+
+#music-icon {
+    font-size: 20px;
+    color: #f8d47c;
+}
+
+@media (max-width: 600px) {
+    #music-player {
+        right: 14px;
+        bottom: 14px;
+    }
+}
+
+/* END BEAUTIFUL MUSIC PLAYER */
+
+
+/* ===================================
+   ACCESSIBILITY POLISH
+=================================== */
+
+/* Clear focus indicator for keyboard navigation */
+button:focus-visible,
+a:focus-visible,
+.chapter-book:focus-visible {
+    outline: 3px solid #ffd700;
+    outline-offset: 5px;
+    border-radius: 8px;
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+
+/* ===================================
+   MUSIC STATUS MESSAGE
+=================================== */
+
+.music-status {
+    color: #ffd700;
+    font-size: 12px;
+    text-align: center;
+    margin-top: 6px;
+    line-height: 1.5;
+}
+
